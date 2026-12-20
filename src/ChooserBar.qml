@@ -65,7 +65,7 @@ Item {
                         backend.navigate(here)
                         nameField.text = ""
                     }
-                } else if (backend.goTyped(name.startsWith("/") || name.startsWith("~") || into === backend.path ? name : here)) {
+                } else if (backend.goTyped(name, into)) {
                     nameField.text = ""
                 }
             } else if (pane.current.isDir) {
